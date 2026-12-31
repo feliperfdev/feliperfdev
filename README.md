@@ -1,4 +1,4 @@
-<img src='assets/header.jpg'/>
+<img src='assets/my_header.png'/>
 
 Hey! I'm Felipe, a 25-year-old Full-Stack Software Engineer passionate about technology, science, AI, calculus, the geek universe, and everything that involves creativity.
 
