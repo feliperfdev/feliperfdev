@@ -1,6 +1,6 @@
 <img src='assets/header.jpg'/>
 
-Hey! I'm Felipe, a 24-year-old Full-Stack Software Engineer passionate about technology, science, AI, calculus, the geek universe, and everything that involves creativity.
+Hey! I'm Felipe, a 25-year-old Full-Stack Software Engineer passionate about technology, science, AI, calculus, the geek universe, and everything that involves creativity.
 
 I turn ideas into products, whether that means crafting pixel-perfect mobile experiences, building robust APIs, or wiring up the infrastructure that keeps it all running. Lately I've been diving deep into mobile architecture and complex integrations: BLE devices, native bridges (Kotlin/Swift), and multiplatform Flutter plugins.
 
@@ -64,9 +64,12 @@ Building in public: [Follow me on Threads](https://www.threads.com/@feliper.tech
 
 #### **💙 Featured Projects**
 
-- **Sololy** _(in development)_
-  - A local-first mobile app for people who live alone to manage their daily routine, with no punitive gamification and no streaks.
-  - Built with **Flutter**, MVVM with **Provider** and per-route DI, **SQLite** with a versioned schema (soft delete, partial indexes, CHECK constraints) and recurrence modeling with materialized occurrences.
+- [Inksecret]()
+  - A private diary for Android and iOS, built with Flutter. Everything you write stays on your phone, in an encrypted database behind a PIN. There's no account, no server and no network access.
+  - New entries start with a green title that darkens over the days, like ink drying on paper.
+  - **Under the hood:** hexagonal architecture, SQLCipher with raw SQL and native-feeling Material and Cupertino interfaces.
+  <img src="assets/inksecret_eng_header.png"/>
+  - SOON: [Play Store (Android)]() & [App Store (iOS)]()
 
 - [Shortenkai](https://github.com/feliperfdev/Shortenkai)
   - Shortenkai is a URL shortener REST API built with ASP.NET Core 10. It generates short codes via SHA-256 hashing, supports optional custom slugs, and persists data in PostgreSQL through Entity Framework Core. Redirect lookups are cached in Redis to minimize database round-trips, and the API is documented via Swagger UI.
@@ -77,25 +80,6 @@ Building in public: [Follow me on Threads](https://www.threads.com/@feliper.tech
 - [Pokémon API](https://github.com/feliperfdev/PokemonTrainersAPI-ASP.NET)
   - A ASP.NET API which I developed creating a "Trainer-Pokémon" organization system by team parties and PC-Box (Pokémon core game systems).
   - The project is fully "backended", so it's a ASP.NET API integrated to a PostgreSQL database without any frontend.
-
-- [Wander Level](https://www.threads.com/@feliper.tech/post/DTS_R-ckWtB?xmt=AQF0H7e8doDmwnBewqo3sGzInWYm9NKoPsUngEu9vXq9wA)
-  - A Micro-SaaS mobile app I'm developing at the moment to gamify vacations tracking.
-  - Mobile app being developed with **Flutter**, backend serverless with **Supabase**. Applying offline-first strategies with sync-queue, managing local data with **Drift ORM**.
-
-- [FinanceTracker](https://www.linkedin.com/posts/feliperdev_flutter-typescript-programacao-activity-7374443945122246656-Fj_W/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC5Uu1QBLhANm2nfwIcgz4gq2G62VzhFMO4)
-  - A SideProject mobile app I've developed to manage personal finances.
-  - Mobile app being developed with **Flutter**, backend with **AWS DynamoDB** as database, **AWS Lambda Functions** to serverless function calling, **AWS API Gateway** to API deploy and management and **AWS Cognito** to authentication.
-
-- [Aibum](https://www.aibum.app/)
-  - A Micro-SaaS to generate beautiful images to coloring by sending pictures from your own gallery .
-  - Flutter web app built with **Flutter**, APIs with **Supabase** and **Express.js**.
-
-- [KeepLinked](https://www.keeplinks.in/)
-  - My first Micro-SaaS: organize all your links in custom folders, with tags and privacy. Save, find, and access everything important to you, from anywhere, anytime. Simple, secure, and your way.
-  - Mobile app built with **Flutter**, APIs with **Supabase** and **Express.js**, browser extension with **React + Vite.js**.
-
-- [AbacatePay Dart/Flutter SDK](https://pub.dev/packages/abacatepay)
-  - SDK for integrating [AbacatePay](https://www.abacatepay.com/) in Flutter/Dart apps.
 
 - [Flutter4Noobs](https://github.com/feliperfdev/flutter4noobs/)
 - [Minecraft Plugins](https://github.com/feliperfdev-MC-Plugins)
