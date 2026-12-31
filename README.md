@@ -1,4 +1,4 @@
-<img src='assets/my_header.png'/>
+<img src='assets/my_header.jpg'/>
 
 Hey! I'm Felipe, a 25-year-old Full-Stack Software Engineer passionate about technology, science, AI, calculus, the geek universe, and everything that involves creativity.
 
@@ -69,7 +69,7 @@ Building in public: [Follow me on Threads](https://www.threads.com/@feliper.tech
   - New entries start with a green title that darkens over the days, like ink drying on paper.
   - **Under the hood:** hexagonal architecture, SQLCipher with raw SQL and native-feeling Material and Cupertino interfaces.
   <img src="assets/inksecret_eng_header.png"/>
-  - [PlayStore](https://feliperdev.link) & [AppStore](https://feliperdev.link)
+SOON: [Play Store (Android)]() & [App Store (iOS)]()
 
 - [Shortenkai](https://github.com/feliperfdev/Shortenkai)
   - Shortenkai is a URL shortener REST API built with ASP.NET Core 10. It generates short codes via SHA-256 hashing, supports optional custom slugs, and persists data in PostgreSQL through Entity Framework Core. Redirect lookups are cached in Redis to minimize database round-trips, and the API is documented via Swagger UI.
